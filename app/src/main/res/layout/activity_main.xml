@@ -62,7 +62,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="36dp"
                     android:layout_marginEnd="8dp"
-                    android:background="@drawable/pill_nav_active"
+                    android:background="@drawable/pill_key_dark"
                     android:paddingHorizontal="16dp"
                     android:text="الكل"
                     android:textColor="#FFFFFF"
@@ -551,7 +551,7 @@
             android:layout_height="48dp"
             android:layout_marginStart="6dp"
             android:layout_weight="1"
-            android:background="@drawable/pill_nav_active"
+            android:background="@drawable/pill_key_dark"
             android:text="⌂ الصفحة الرئيسية"
             android:textColor="#FFFFFF"
             android:textSize="14sp" />

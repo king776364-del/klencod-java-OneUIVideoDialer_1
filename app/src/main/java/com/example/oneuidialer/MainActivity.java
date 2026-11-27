@@ -199,7 +199,7 @@ public class MainActivity extends Activity {
         layoutKeypadPanel.setVisibility(View.GONE);
         layoutSettingsScreen.setVisibility(View.GONE);
         layoutDrawerMenu.setVisibility(View.GONE);
-        btnNavHome.setBackgroundResource(R.drawable.pill_nav_active);
+        btnNavHome.setBackgroundResource(R.drawable.pill_key_dark);
         btnNavKeypad.setBackgroundResource(R.drawable.pill_key_dark);
     }
 
@@ -211,7 +211,7 @@ public class MainActivity extends Activity {
         } else {
             layoutHomeScreen.setVisibility(View.VISIBLE);
             layoutKeypadPanel.setVisibility(View.VISIBLE);
-            btnNavKeypad.setBackgroundResource(R.drawable.pill_nav_active);
+            btnNavKeypad.setBackgroundResource(R.drawable.pill_key_dark);
             btnNavHome.setBackgroundResource(R.drawable.pill_key_dark);
         }
     }
